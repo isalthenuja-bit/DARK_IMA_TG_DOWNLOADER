@@ -1,0 +1,2 @@
+fastapi>=0.115
+telethon>=1.42
